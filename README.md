@@ -20,6 +20,7 @@ The following design patterns were used in the making of this project:
 
 Creational 
 
+
 Prototype Pattern 
 
 For this we’ve created a prototype animal class on which each animal is built. This cloning of a pre-built prototype allows us to get rid of repeated initialization code. 
@@ -32,6 +33,7 @@ The construction of the barn in which the animals will be placed can be done by 
 
 Structural 
 
+
 Decorator Pattern 
 
 Adds a new behavior (cold/freezing) to each animal during the winter cycle. This is then removed once the winter cycle ends. Using a decorator allows us to do this without making a new subclass. It can also be added and removed at runtime. 
@@ -43,6 +45,7 @@ The animal classes will differ by two classes, type and gender.
  
 
 Behavioral 
+
 
 The State Pattern 
 
