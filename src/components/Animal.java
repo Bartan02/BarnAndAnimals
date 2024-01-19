@@ -9,11 +9,11 @@ public class Animal {
         this.gender = new Gender(gender);
     }
 
-    //DECORATOR FOR SOUND TBD
-    protected void setSound(String sound){
-
-    }
     public void makeSound(){
+        System.out.println("Silence");
+    }
 
+    public String getName() {
+        return name;
     }
 }
