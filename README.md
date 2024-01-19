@@ -35,11 +35,11 @@ The construction of the barn in which the animals will be placed can be done by 
 
 #### Decorator Pattern 
 
-Adds a new behavior (cold/freezing) to each animal during the winter cycle. This is then removed once the winter cycle ends. Using a decorator allows us to do this without making a new subclass. It can also be added and removed at runtime. 
+Adds a new behavior makeSound() to the animal. Using a decorator allows us to do this without making a new subclass. It can also be added and removed at runtime. 
 
 #### Bridge Pattern 
 
-The animal classes will differ by two classes, type and gender. 
+The animal classes will differ by two classes, the animal itself and its type/gender. 
 
  
 
@@ -49,7 +49,3 @@ The animal classes will differ by two classes, type and gender.
 #### The State Pattern 
 
 The device/monitor on which you build the barn has multiple states: on, off, building, error. You must turn on the device to start building the barn. Only one component of the barn (walls, roof, rooms) can be built at a time, attempting to build a second component will throw an error and stop both components from being built. 
-
-#### Chain of Responsibility Pattern 
-
-The replenishing of the animals’ cages must be done in order, starting with food, then water, then toys. If there is not enough feed in the cages, it must be refilled before moving on to other steps. Once there is enough feed, the same must be done with water and toys. Each step must be completed to gain access to the next one. 
