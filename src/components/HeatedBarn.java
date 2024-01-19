@@ -3,13 +3,13 @@ package components;
 public class HeatedBarn extends Barn{
     private boolean isHeating;
     public HeatedBarn(){
-
+        super();
+        this.isHeating = true;
     }
     public boolean getHeatingSystem(){
         return this.isHeating;
     }
     public void switchHeatingSystem(){
-        if(this.isHeating) this.isHeating = false;
-        else this.isHeating = true;
+        this.isHeating = !this.isHeating;
     }
 }

@@ -1,5 +1,6 @@
 package components.states;
 
+import components.Animal;
 import components.Barn;
 
 public class LockedState extends State {
@@ -23,5 +24,15 @@ public class LockedState extends State {
     @Override
     public String onCheck() {
         return "Currently closed";
+    }
+
+    @Override
+    public void addAnimal(Animal animal) {
+        throw new Error("Barn is closed! Interaction with animals impossible!");
+    }
+
+    @Override
+    public void removeAnimal(Integer id) {
+        throw new Error("Barn is closed! Interaction with animals impossible!");
     }
 }

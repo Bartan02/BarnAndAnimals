@@ -3,8 +3,8 @@ package components.animals;
 import components.Animal;
 
 public class Cow extends Animal {
-    public Cow(){
-        super();
+    public Cow(String name, String gender){
+        super(name, gender);
 
     }
 }

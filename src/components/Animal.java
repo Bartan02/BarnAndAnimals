@@ -8,6 +8,7 @@ public class Animal {
         this.name = name;
         this.gender = new Gender(gender);
     }
+
     //DECORATOR FOR SOUND TBD
     protected void setSound(String sound){
 
