@@ -8,12 +8,4 @@ public class Animal {
         this.name = name;
         this.gender = new Gender(gender);
     }
-
-    public void makeSound(){
-        System.out.println("Silence");
-    }
-
-    public String getName() {
-        return name;
-    }
 }
