@@ -29,4 +29,9 @@ public class OpenState extends State {
     public void addAnimal(Animal animal) {
         this.barn.getAnimals().add(animal);
     }
+
+    @Override
+    public void removeAnimal(Integer id) {
+        this.barn.getAnimals().remove(this.barn.getAnimal(id));
+    }
 }
