@@ -17,7 +17,7 @@ public class LockedState extends State {
     @Override
     public String onOpen() {
         barn.changeState(new OpenState(barn));
-        return "Closed";
+        return "Opened";
     }
 
     @Override
