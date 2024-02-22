@@ -1,7 +1,9 @@
 package components;
 
+import components.states.OpenState;
 import components.states.State;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class Barn {
@@ -12,6 +14,8 @@ public class Barn {
     public Barn(){
         this.idCounter = 0;
         this.operational = false;
+        this.state = new OpenState(this);
+        this.animals = new ArrayList<Animal>();
     }
     public List<Animal> getAnimals(){
         return this.animals;

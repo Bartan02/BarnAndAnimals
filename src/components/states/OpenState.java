@@ -5,7 +5,7 @@ import components.Barn;
 
 public class OpenState extends State {
 
-    OpenState(Barn barn) {
+    public OpenState(Barn barn) {
         super(barn);
     }
 
