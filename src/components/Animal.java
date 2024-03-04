@@ -8,4 +8,8 @@ public class Animal {
         this.name = name;
         this.gender = new Gender(gender);
     }
+
+    public Animal clone(){
+        return new Animal(this.name, this.gender.getGender());
+    }
 }

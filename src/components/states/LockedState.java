@@ -5,7 +5,7 @@ import components.Barn;
 
 public class LockedState extends State {
 
-    LockedState(Barn barn) {
+    public LockedState(Barn barn) {
         super(barn);
         barn.setOperational(false);
     }
